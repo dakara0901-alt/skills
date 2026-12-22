@@ -11,6 +11,7 @@
 - Adobe Premiere Pro
 - CapCut（手軽・自動字幕)
 - Descript（テキスト編集型)
+- AI動画生成の併用（Runway / Google Veo / Kling で素材・B-roll生成)
 
 ## 🛠 実践ステップ
 1. 不要部分を削りテンポを作る

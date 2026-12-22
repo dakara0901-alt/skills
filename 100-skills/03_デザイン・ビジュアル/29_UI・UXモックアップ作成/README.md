@@ -7,9 +7,10 @@
 <br>
 
 ## 🌍 世界最高峰のツール・手法
-- Figma（業界標準)
-- Framer（高機能プロトタイプ)
-- v0 / AI UI生成
+- Figma（業界標準・Figma Make / AIで画面生成)
+- v0（Vercel・自然言語→Reactコード)
+- Framer（サイト制作・プロトタイプ)
+- Google Stitch / Magic Patterns（プロンプト→UI)
 - ユーザビリティ原則
 
 ## 🛠 実践ステップ

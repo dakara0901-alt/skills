@@ -7,10 +7,12 @@
 <br>
 
 ## 🌍 世界最高峰のツール・手法
-- Midjourney（品質最高峰)
-- DALL·E / GPT Image
-- Stable Diffusion / ComfyUI（自由度)
+- Midjourney（画風・品質の定番)
+- Flux 2 / Black Forest Labs（フォトリアル最強格)
+- GPT Image（指示追従・反復編集に強い)
+- Ideogram（文字入り画像・ロゴ/バナー向き)
 - Adobe Firefly（商用安全)
+- Stable Diffusion / ComfyUI（ローカル・自由度)
 
 ## 🛠 実践ステップ
 1. 用途と権利要件(商用可否)を確認
